@@ -22,7 +22,7 @@ categories:
     <div class="publication-list">
       <article class="publication-item">
         <div class="publication-year">2026</div>
-        <div><h3 class="news-brief">NIH award (Principal Investigator: Zihao Wang): ~$495,538 for 2027–2029 · Generative Precision Imaging for Surgery Guidance and Precision Intervention.</h3></div>
+        <div><h3 class="news-brief">NIH award (PI): ~$495,538 for 2027–2029 · Generative Precision Imaging for Surgery Guidance and Precision Intervention.</h3></div>
       </article>
       <article class="publication-item">
         <div class="publication-year">2026</div>
