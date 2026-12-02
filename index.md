@@ -22,7 +22,7 @@ categories:
     <div class="publication-list">
       <article class="publication-item">
         <div class="publication-year">2026</div>
-        <div><h3 class="news-brief">NIH award (PI): ~$495,538 for 2027–2029 · Generative Precision Imaging for Surgery Guidance and Precision Intervention.</h3></div>
+        <div><h3 class="news-brief">My lab is funded by NIH (Sole PI $495,538) to research Generative Imaging for Surgery Guidance and Precision Intervention from 2027 to 2029</h3></div>
       </article>
       <article class="publication-item">
         <div class="publication-year">2026</div>
