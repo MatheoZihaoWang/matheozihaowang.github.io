@@ -3,7 +3,7 @@
 
   var STORAGE_KEY = 'zihao-site-language';
   var exactZh = {
-    "NIH award (PI): ~$495,538 for 2027–2029 · Generative Precision Imaging for Surgery Guidance and Precision Intervention.": "以项目负责人（PI）身份获 NIH 资助约 495,538 美元（2027–2029 年），用于面向手术导航和精准干预的生成式精准成像研究。",
+    "My lab is funded by NIH (Sole PI $495,538) to research Generative Imaging for Surgery Guidance and Precision Intervention from 2027 to 2029": "我的实验室获得 NIH 资助（本人为唯一项目负责人，资助金额为 495,538 美元），将于 2027 至 2029 年开展面向手术导航和精准干预的生成式成像研究。",
     'Menu': '菜单',
     'Home': '首页',
     'Research': '研究',
