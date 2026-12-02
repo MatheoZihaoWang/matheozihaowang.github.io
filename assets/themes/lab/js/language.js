@@ -3,7 +3,7 @@
 
   var STORAGE_KEY = 'zihao-site-language';
   var exactZh = {
-    "NIH award (Principal Investigator: Zihao Wang): ~$495,538 for 2027–2029 · Generative Precision Imaging for Surgery Guidance and Precision Intervention.": "王子豪担任项目负责人（PI），获 NIH 资助约 495,538 美元（2027–2029 年），用于面向手术导航和精准干预的生成式精准成像研究。",
+    "NIH award (PI): ~$495,538 for 2027–2029 · Generative Precision Imaging for Surgery Guidance and Precision Intervention.": "以项目负责人（PI）身份获 NIH 资助约 495,538 美元（2027–2029 年），用于面向手术导航和精准干预的生成式精准成像研究。",
     'Menu': '菜单',
     'Home': '首页',
     'Research': '研究',
