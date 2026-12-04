@@ -1,0 +1,32 @@
+/* Preserve the existing logo columns and allow space for the fifth mark. */
+#support .support-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  max-width: 656px;
+}
+
+.support-openai img {
+  display: block;
+  width: 110px;
+  max-width: 100%;
+  height: auto;
+}
+
+.support-openai .support-openai__dark,
+html[data-theme="dark"] .support-openai__light {
+  display: none;
+}
+
+html[data-theme="dark"] .support-openai__dark {
+  display: block;
+}
+
+@media (max-width: 540px) {
+  #support .support-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media print {
+  html[data-theme="dark"] .support-openai__light { display: block; }
+  html[data-theme="dark"] .support-openai__dark { display: none; }
+}
