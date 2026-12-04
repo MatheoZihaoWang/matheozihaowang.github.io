@@ -136,6 +136,7 @@ categories:
   </div>
 </section>
 
+<link rel="stylesheet" href="/assets/themes/lab/css/support-openai.css">
 <section class="section-block" id="support">
   <div class="section-kicker">SPONSOR &amp; SUPPORTOR</div>
   <div class="section-content">
@@ -151,6 +152,11 @@ categories:
       </a>
       <a class="support-mark" href="https://astecindustries.com/" aria-label="Astec Industries">
         <span class="pixel-logo" data-pixel-mark="astec" aria-hidden="true"></span>
+      </a>
+      <!-- Official OpenAI wordmarks, reproduced without modification. -->
+      <a class="support-mark support-openai" href="https://openai.com/" aria-label="OpenAI (research support)">
+        <img class="support-openai__light" src="/assets/images/support-openai-black.svg" alt="" width="1212" height="542">
+        <img class="support-openai__dark" src="/assets/images/support-openai-white.svg" alt="" width="1212" height="542">
       </a>
     </div>
   </div>
