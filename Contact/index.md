@@ -1,17 +1,1 @@
----
-layout: default
-title: Contact | Zihao Wang
-description: Contact Zihao Wang, PhD.
----
-
-<section class="page-hero">
-  <div class="hero__eyebrow">Contact</div>
-  <h1>Let’s build useful AI together.</h1>
-  <p>For research, student advising, and collaborations in generative AI, medical imaging, and scientific computing:</p>
-  <p><span class="button button--primary email-obfuscated">zihao [.] wang@ieee.org</span></p>
-</section>
-
-<section class="contact-grid">
-  <div><div class="section-kicker">University</div><h2>University of Tennessee at Chattanooga</h2><p>Computer Science and Engineering Department<br>735 Vine St.<br>Chattanooga, TN, USA</p></div>
-  <div><div class="section-kicker">Online</div><p><a class="text-link" href="https://laplace.center/">Laplace Lab →</a></p><p><a class="text-link" href="https://github.com/LaplaceLab">Laplace Lab GitHub →</a></p><p><a class="text-link" href="https://scholar.google.com/citations?user=A_zik4EAAAAJ&amp;hl=en">Google Scholar →</a></p></div>
-</section>
+LS0tCmxheW91dDogZGVmYXVsdAp0aXRsZTogQ29udGFjdCB8IFppaGFvIFdhbmcKZGVzY3JpcHRpb246IENvbnRhY3QgWmloYW8gV2FuZywgUGhELgotLS0KCjxzZWN0aW9uIGNsYXNzPSJwYWdlLWhlcm8iPgogIDxkaXYgY2xhc3M9Imhlcm9fX2V5ZWJyb3ciPkNvbnRhY3Q8L2Rpdj4KICA8aDE+TGV04oCZcyBidWlsZCB1c2VmdWwgQUkgdG9nZXRoZXIuPC9oMT4KICA8cD5Gb3IgcmVzZWFyY2gsIHN0dWRlbnQgYWR2aXNpbmcsIGFuZCBjb2xsYWJvcmF0aW9ucyBpbiBnZW5lcmF0aXZlIEFJLCBtZWRpY2FsIGltYWdpbmcsIGFuZCBzY2llbnRpZmljIGNvbXB1dGluZzo8L3A+CiAgPHA+PHNwYW4gY2xhc3M9ImJ1dHRvbiBidXR0b24tLXByaW1hcnkgZW1haWwtb2JmdXNjYXRlZCI+emloYW8gWy5dIHdhbmdAaWVlZS5vcmc8L3NwYW4+PC9wPgo8L3NlY3Rpb24+Cgo8cD48YSBjbGFzcz0idGV4dC1saW5rIiBocmVmPSIvSm9pbi8jYXBwbGljYXRpb24tcG9saWN5Ij5BcHBseWluZyB0byB0aGUgbGFiPyBTZWUgb3VyIGFwcGxpY2F0aW9uIHBvbGljeSBiZWZvcmUgZ2V0dGluZyBpbiB0b3VjaC48L2E+PC9wPgoKPHNlY3Rpb24gY2xhc3M9ImNvbnRhY3QtZ3JpZCI+CiAgPGRpdj48ZGl2IGNsYXNzPSJzZWN0aW9uLWtpY2tlciI+VW5pdmVyc2l0eTwvZGl2PjxoMj5Vbml2ZXJzaXR5IG9mIFRlbm5lc3NlZSBhdCBDaGF0dGFub29nYTwvaDI+PHA+Q29tcHV0ZXIgU2NpZW5jZSBhbmQgRW5naW5lZXJpbmcgRGVwYXJ0bWVudDxicj43MzUgVmluZSBTdC48YnI+Q2hhdHRhbm9vZ2EsIFROLCBVU0E8L3A+PC9kaXY+CiAgPGRpdj48ZGl2IGNsYXNzPSJzZWN0aW9uLWtpY2tlciI+T25saW5lPC9kaXY+PHA+PGEgY2xhc3M9InRleHQtbGluayIgaHJlZj0iaHR0cHM6Ly9sYXBsYWNlLmNlbnRlci8iPkxhcGxhY2UgTGFiIOKGkjwvYT48L3A+PHA+PGEgY2xhc3M9InRleHQtbGluayIgaHJlZj0iaHR0cHM6Ly9naXRodWIuY29tL0xhcGxhY2VMYWIiPkxhcGxhY2UgTGFiIEdpdEh1YiDihpI8L2E+PC9wPjxwPjxhIGNsYXNzPSJ0ZXh0LWxpbmsiIGhyZWY9Imh0dHBzOi8vc2Nob2xhci5nb29nbGUuY29tL2NpdGF0aW9ucz91c2VyPUFfemlrNEVBQUFBSiZhbXA7aGw9ZW4iPkdvb2dsZSBTY2hvbGFyIOKGkjwvYT48L3A+PC9kaXY+Cjwvc2VjdGlvbj4K
