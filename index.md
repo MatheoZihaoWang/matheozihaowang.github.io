@@ -22,6 +22,10 @@ categories:
     <div class="publication-list">
       <article class="publication-item">
         <div class="publication-year">2026</div>
+        <div><h3 class="news-brief">I became a Corresponding Member of the International Union of Radio Science (URSI).</h3></div>
+      </article>
+      <article class="publication-item">
+        <div class="publication-year">2026</div>
         <div><h3 class="news-brief">My lab is funded by NIH (Sole PI $495,538) to research Generative Imaging for Surgery Guidance and Precision Intervention from 2027 to 2029</h3></div>
       </article>
       <article class="publication-item">
