@@ -47,6 +47,7 @@
     'Explore research': '浏览研究',
     'Get in touch': '联系我',
     'Recent news': '近期动态',
+    'I became a Corresponding Member of the International Union of Radio Science (URSI).': '我成为国际无线电科学联盟（URSI）的通讯会员。',
     'Latent Visual Contrastive Reasoning with Multi-Branch Exploration was accepted at IEEE BigData 2026.': '论文《Latent Visual Contrastive Reasoning with Multi-Branch Exploration》获 IEEE BigData 2026 接收。',
     'Co-advised student Jingbo Wang, jointly advised with Shaogang Ren at UTC, published SCDM at NeurIPS 2026.': '与 UTC 任少刚教授共同指导的学生王敬博在 NeurIPS 2026 发表 SCDM。',
     'I will serve ICLR as an Area Chair.': '我将担任 ICLR 领域主席。',
