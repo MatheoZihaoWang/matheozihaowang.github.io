@@ -22,6 +22,10 @@ categories:
     <div class="publication-list">
       <article class="publication-item">
         <div class="publication-year">2026</div>
+        <div><h3 class="news-brief">Congratulations to Kegeng Tang on passing his PhD qualifying exam and officially advancing to doctoral candidacy!</h3></div>
+      </article>
+      <article class="publication-item">
+        <div class="publication-year">2026</div>
         <div><h3 class="news-brief">I became a Corresponding Member of the International Union of Radio Science (URSI).</h3></div>
       </article>
       <article class="publication-item">
